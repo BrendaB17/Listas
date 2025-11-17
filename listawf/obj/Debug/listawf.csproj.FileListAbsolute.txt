@@ -1,0 +1,13 @@
+E:\6to info\lab.programacion\listawf\bin\Debug\listawf.exe.config
+E:\6to info\lab.programacion\listawf\bin\Debug\listawf.exe
+E:\6to info\lab.programacion\listawf\bin\Debug\listawf.pdb
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.csproj.AssemblyReference.cache
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.Form1.resources
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.Form2.resources
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.Properties.Resources.resources
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.csproj.GenerateResource.cache
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.csproj.CoreCompileInputs.cache
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.exe
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.pdb
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.Form3.resources
+E:\6to info\lab.programacion\listawf\obj\Debug\listawf.Form4.resources
